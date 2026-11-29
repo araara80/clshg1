@@ -44,21 +44,21 @@
     {
       "name": "ALRZ☃️-1",
       "type": "vless",
-      "server": "172.64.80.1",
+      "server": "104.18.12.225",
       "port": 443,
-      "uuid": "8344360f-0349-4784-a19f-33fd92e89389",
+      "uuid": "48bec683-7bcf-44e9-9abb-4d287fd1c752",
       "network": "grpc",
       "tls": true,
       "udp": true,
       "skip-cert-verify": false,
       "tcp-fast-open": true,
       "fast-open": true,
-      "servername": "sync.2ml.bid",
+      "servername": "a1015.afl7t8f.com",
       "flow": "",
-      "client-fingerprint": "firefox",
+      "client-fingerprint": "chrome",
       "packet-encoding": "xudp",
       "grpc-opts": {
-        "grpc-service-name": "v3-direct",
+        "grpc-service-name": "f90349a7ff1fc988bf3f07654ba096e4",
         "grpc-mode": "gun"
       }
     },
@@ -86,6 +86,54 @@
     {
       "name": "ALRZ☃️-3",
       "type": "vless",
+      "server": "85.208.86.68",
+      "port": 443,
+      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+      "network": "grpc",
+      "tls": true,
+      "udp": true,
+      "skip-cert-verify": false,
+      "tcp-fast-open": true,
+      "fast-open": true,
+      "servername": "river-4-424.rtbcdn.ru",
+      "flow": "",
+      "client-fingerprint": "edge",
+      "packet-encoding": "xudp",
+      "grpc-opts": {
+        "grpc-service-name": "api.v1.StreamService",
+        "grpc-mode": "gun"
+      },
+      "alpn": [
+        "h2"
+      ]
+    },
+    {
+      "name": "ALRZ☃️-4",
+      "type": "vless",
+      "server": "85.208.86.68",
+      "port": 443,
+      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+      "network": "grpc",
+      "tls": true,
+      "udp": true,
+      "skip-cert-verify": false,
+      "tcp-fast-open": true,
+      "fast-open": true,
+      "servername": "river-3-364.rtbcdn.ru",
+      "flow": "",
+      "client-fingerprint": "edge",
+      "packet-encoding": "xudp",
+      "grpc-opts": {
+        "grpc-service-name": "api.v1.StreamService",
+        "grpc-mode": "gun"
+      },
+      "alpn": [
+        "h2"
+      ]
+    },
+    {
+      "name": "ALRZ☃️-5",
+      "type": "vless",
       "server": "531f38f34b1b1689.mbcloudy.ir",
       "port": 56625,
       "uuid": "cf049295-3b7c-4777-afd7-f57f25a7c76e",
@@ -105,28 +153,7 @@
       }
     },
     {
-      "name": "ALRZ☃️-4",
-      "type": "vless",
-      "server": "51.194.118.38",
-      "port": 443,
-      "uuid": "7ff1e7e1-2b5a-4e53-ae77-1516f9eb7754",
-      "network": "grpc",
-      "tls": true,
-      "udp": true,
-      "skip-cert-verify": false,
-      "tcp-fast-open": true,
-      "fast-open": true,
-      "servername": "a1259.ve8nzuk.com",
-      "flow": "",
-      "client-fingerprint": "chrome",
-      "packet-encoding": "xudp",
-      "grpc-opts": {
-        "grpc-service-name": "50a5f706c8ea4433838a207d435fbf031b008a9a",
-        "grpc-mode": "gun"
-      }
-    },
-    {
-      "name": "ALRZ☃️-5",
+      "name": "ALRZ☃️-6",
       "type": "vless",
       "server": "l4.l-itx.info",
       "port": 7443,
@@ -147,49 +174,49 @@
       }
     },
     {
-      "name": "ALRZ☃️-6",
-      "type": "vless",
-      "server": "145.79.177.134",
-      "port": 6443,
-      "uuid": "391a32c6-084c-4d61-8e8d-472678021dac",
-      "network": "grpc",
-      "tls": false,
-      "udp": true,
-      "skip-cert-verify": false,
-      "tcp-fast-open": true,
-      "fast-open": true,
-      "servername": "",
-      "flow": "",
-      "client-fingerprint": "chrome",
-      "packet-encoding": "xudp",
-      "grpc-opts": {
-        "grpc-service-name": "/api/v1/update",
-        "grpc-mode": "gun"
-      }
-    },
-    {
       "name": "ALRZ☃️-7",
       "type": "vless",
-      "server": "189.30.65.203",
-      "port": 2083,
-      "uuid": "490dc3b4-8d1d-49fd-840e-bd5277b41557",
+      "server": "104.18.12.225",
+      "port": 443,
+      "uuid": "48bec683-7bcf-44e9-9abb-4d287fd1c752",
       "network": "grpc",
-      "tls": false,
+      "tls": true,
       "udp": true,
       "skip-cert-verify": false,
       "tcp-fast-open": true,
       "fast-open": true,
-      "servername": "",
+      "servername": "a1015.afl7t8f.com",
       "flow": "",
       "client-fingerprint": "chrome",
       "packet-encoding": "xudp",
       "grpc-opts": {
-        "grpc-service-name": "service-41f6a2a01377",
+        "grpc-service-name": "f90349a7ff1fc988bf3f07654ba096e4",
         "grpc-mode": "gun"
       }
     },
     {
       "name": "ALRZ☃️-8",
+      "type": "vless",
+      "server": "200.169.179.233",
+      "port": 443,
+      "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+      "network": "grpc",
+      "tls": true,
+      "udp": true,
+      "skip-cert-verify": false,
+      "tcp-fast-open": true,
+      "fast-open": true,
+      "servername": "vps3.nemnogogo.com",
+      "flow": "",
+      "client-fingerprint": "chrome",
+      "packet-encoding": "xudp",
+      "grpc-opts": {
+        "grpc-service-name": "mobile.api.Event",
+        "grpc-mode": "gun"
+      }
+    },
+    {
+      "name": "ALRZ☃️-9",
       "type": "vless",
       "server": "sca16.myfymain.com",
       "port": 8880,
@@ -210,11 +237,11 @@
       }
     },
     {
-      "name": "ALRZ☃️-9",
+      "name": "ALRZ☃️-10",
       "type": "vless",
       "server": "www.pexqelo.ir",
       "port": 443,
-      "uuid": "a8efe112-6b4e-4b05-9098-a332d345df6f",
+      "uuid": "1ca992ad-f170-403c-bdbe-f9bcce8ed655",
       "network": "grpc",
       "tls": true,
       "udp": true,
@@ -231,7 +258,28 @@
       }
     },
     {
-      "name": "ALRZ☃️-10",
+      "name": "ALRZ☃️-11",
+      "type": "vless",
+      "server": "81.90.17.116",
+      "port": 777,
+      "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
+      "network": "grpc",
+      "tls": true,
+      "udp": true,
+      "skip-cert-verify": false,
+      "tcp-fast-open": true,
+      "fast-open": true,
+      "servername": "it.nvidia.com",
+      "flow": "",
+      "client-fingerprint": "firefox",
+      "packet-encoding": "xudp",
+      "grpc-opts": {
+        "grpc-service-name": "GunService",
+        "grpc-mode": "gun"
+      }
+    },
+    {
+      "name": "ALRZ☃️-12",
       "type": "vless",
       "server": "91.107.179.99",
       "port": 443,
@@ -252,7 +300,7 @@
       }
     },
     {
-      "name": "ALRZ☃️-11",
+      "name": "ALRZ☃️-13",
       "type": "vless",
       "server": "91.107.179.99",
       "port": 443,
@@ -269,6 +317,27 @@
       "packet-encoding": "xudp",
       "grpc-opts": {
         "grpc-service-name": "GunService",
+        "grpc-mode": "gun"
+      }
+    },
+    {
+      "name": "ALRZ☃️-14",
+      "type": "vless",
+      "server": "145.79.177.134",
+      "port": 6443,
+      "uuid": "391a32c6-084c-4d61-8e8d-472678021dac",
+      "network": "grpc",
+      "tls": true,
+      "udp": true,
+      "skip-cert-verify": false,
+      "tcp-fast-open": true,
+      "fast-open": true,
+      "servername": "www.semiconductor.samsung.com",
+      "flow": "",
+      "client-fingerprint": "firefox",
+      "packet-encoding": "xudp",
+      "grpc-opts": {
+        "grpc-service-name": "/api/v1/update",
         "grpc-mode": "gun"
       }
     }
@@ -298,7 +367,10 @@
         "ALRZ☃️-8",
         "ALRZ☃️-9",
         "ALRZ☃️-10",
-        "ALRZ☃️-11"
+        "ALRZ☃️-11",
+        "ALRZ☃️-12",
+        "ALRZ☃️-13",
+        "ALRZ☃️-14"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 120,
@@ -320,7 +392,10 @@
         "ALRZ☃️-8",
         "ALRZ☃️-9",
         "ALRZ☃️-10",
-        "ALRZ☃️-11"
+        "ALRZ☃️-11",
+        "ALRZ☃️-12",
+        "ALRZ☃️-13",
+        "ALRZ☃️-14"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 120,
@@ -341,7 +416,10 @@
         "ALRZ☃️-8",
         "ALRZ☃️-9",
         "ALRZ☃️-10",
-        "ALRZ☃️-11"
+        "ALRZ☃️-11",
+        "ALRZ☃️-12",
+        "ALRZ☃️-13",
+        "ALRZ☃️-14"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 300,
