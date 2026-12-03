@@ -44,30 +44,6 @@
     {
       "name": "ALRZ☃️-1",
       "type": "vless",
-      "server": "193.41.86.1",
-      "port": 443,
-      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
-      "network": "grpc",
-      "tls": true,
-      "udp": true,
-      "skip-cert-verify": false,
-      "tcp-fast-open": true,
-      "fast-open": true,
-      "servername": "193.41.86.1",
-      "flow": "",
-      "client-fingerprint": "edge",
-      "packet-encoding": "xudp",
-      "grpc-opts": {
-        "grpc-service-name": "GunService",
-        "grpc-mode": "gun"
-      },
-      "alpn": [
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "ALRZ☃️-2",
-      "type": "vless",
       "server": "209.38.222.192",
       "port": 2096,
       "uuid": "dfee545b-6087-4f13-b2a3-41cc9642d583",
@@ -87,31 +63,32 @@
       }
     },
     {
-      "name": "ALRZ☃️-3",
+      "name": "ALRZ☃️-2",
       "type": "vless",
-      "server": "45.80.69.225",
+      "server": "188.225.44.208",
       "port": 443,
-      "uuid": "3710fcb0-c186-48dc-a75f-08b39a50579a",
+      "uuid": "774c9b17-929d-464a-bff6-08fa22cc5742",
       "network": "grpc",
       "tls": true,
       "udp": true,
       "skip-cert-verify": false,
       "tcp-fast-open": true,
       "fast-open": true,
-      "servername": "v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com",
+      "servername": "origin.dgmasterai.org",
       "flow": "",
-      "client-fingerprint": "edge",
+      "client-fingerprint": "ios",
       "packet-encoding": "xudp",
       "grpc-opts": {
-        "grpc-service-name": "v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com",
+        "grpc-service-name": "rpc.v2.ObjectService",
         "grpc-mode": "gun"
       },
       "alpn": [
-        "h2"
+        "h2",
+        "http/1.1"
       ]
     },
     {
-      "name": "ALRZ☃️-4",
+      "name": "ALRZ☃️-3",
       "type": "vless",
       "server": "531f38f34b1b1689.mbcloudy.ir",
       "port": 56625,
@@ -132,7 +109,7 @@
       }
     },
     {
-      "name": "ALRZ☃️-5",
+      "name": "ALRZ☃️-4",
       "type": "vless",
       "server": "l4.l-itx.info",
       "port": 7443,
@@ -153,7 +130,7 @@
       }
     },
     {
-      "name": "ALRZ☃️-6",
+      "name": "ALRZ☃️-5",
       "type": "vless",
       "server": "187.52.45.236",
       "port": 443,
@@ -174,31 +151,28 @@
       }
     },
     {
-      "name": "ALRZ☃️-7",
+      "name": "ALRZ☃️-6",
       "type": "vless",
-      "server": "85.208.86.68",
-      "port": 443,
-      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+      "server": "78.159.246.83",
+      "port": 445,
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
       "network": "grpc",
       "tls": true,
       "udp": true,
       "skip-cert-verify": false,
       "tcp-fast-open": true,
       "fast-open": true,
-      "servername": "river-3-317.rtbcdn.ru",
+      "servername": "passport.yandex.ru",
       "flow": "",
-      "client-fingerprint": "edge",
+      "client-fingerprint": "safari",
       "packet-encoding": "xudp",
       "grpc-opts": {
-        "grpc-service-name": "api.v1.StreamService",
+        "grpc-service-name": "grpc",
         "grpc-mode": "gun"
-      },
-      "alpn": [
-        "h2"
-      ]
+      }
     },
     {
-      "name": "ALRZ☃️-8",
+      "name": "ALRZ☃️-7",
       "type": "vless",
       "server": "sca16.myfymain.com",
       "port": 8880,
@@ -219,7 +193,7 @@
       }
     },
     {
-      "name": "ALRZ☃️-9",
+      "name": "ALRZ☃️-8",
       "type": "vless",
       "server": "www.pexqelo.ir",
       "port": 443,
@@ -240,11 +214,11 @@
       }
     },
     {
-      "name": "ALRZ☃️-10",
+      "name": "ALRZ☃️-9",
       "type": "vless",
       "server": "www.pexqelo.ir",
       "port": 443,
-      "uuid": "83a2067b-1256-4d8f-b24c-3c8c3f89e7e3",
+      "uuid": "c6182abb-e0d9-47ff-9870-53f81495bbca",
       "network": "grpc",
       "tls": true,
       "udp": true,
@@ -257,6 +231,27 @@
       "packet-encoding": "xudp",
       "grpc-opts": {
         "grpc-service-name": "@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,",
+        "grpc-mode": "gun"
+      }
+    },
+    {
+      "name": "ALRZ☃️-10",
+      "type": "vless",
+      "server": "91.107.179.99",
+      "port": 443,
+      "uuid": "97899a35-53a2-42b0-bc47-587d220772a1",
+      "network": "grpc",
+      "tls": true,
+      "udp": true,
+      "skip-cert-verify": false,
+      "tcp-fast-open": true,
+      "fast-open": true,
+      "servername": "greenpepper.ir",
+      "flow": "",
+      "client-fingerprint": "firefox",
+      "packet-encoding": "xudp",
+      "grpc-opts": {
+        "grpc-service-name": "GunService",
         "grpc-mode": "gun"
       }
     },
@@ -284,21 +279,21 @@
     {
       "name": "ALRZ☃️-12",
       "type": "vless",
-      "server": "91.107.179.99",
-      "port": 443,
-      "uuid": "97899a35-53a2-42b0-bc47-587d220772a1",
+      "server": "152.233.43.77",
+      "port": 16923,
+      "uuid": "c065e1bb-cb56-41e5-b043-9dfd15b67565",
       "network": "grpc",
       "tls": true,
       "udp": true,
       "skip-cert-verify": false,
       "tcp-fast-open": true,
       "fast-open": true,
-      "servername": "greenpepper.ir",
+      "servername": "api-maps.yandex.ru",
       "flow": "",
-      "client-fingerprint": "firefox",
+      "client-fingerprint": "chrome",
       "packet-encoding": "xudp",
       "grpc-opts": {
-        "grpc-service-name": "GunService",
+        "grpc-service-name": "neurex",
         "grpc-mode": "gun"
       }
     }
