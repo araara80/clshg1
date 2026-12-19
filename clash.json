@@ -151,7 +151,7 @@
       "type": "vless",
       "server": "www.pexqelo.ir",
       "port": 443,
-      "uuid": "69b28dfa-9e68-4964-9371-9f2a01276f2d",
+      "uuid": "c3501cbb-1870-4a28-bfa5-5e1c81d3816a",
       "network": "grpc",
       "tls": true,
       "udp": true,
