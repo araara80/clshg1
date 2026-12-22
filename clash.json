@@ -107,26 +107,23 @@
     {
       "name": "ALRZ☃️-4",
       "type": "vless",
-      "server": "45.145.56.45",
+      "server": "144.31.171.20",
       "port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
       "network": "grpc",
       "tls": true,
       "udp": true,
       "skip-cert-verify": false,
       "tcp-fast-open": true,
       "fast-open": true,
-      "servername": "45.145.56.78",
+      "servername": "pl2.omgcloud.ru",
       "flow": "",
-      "client-fingerprint": "edge",
+      "client-fingerprint": "firefox",
       "packet-encoding": "xudp",
       "grpc-opts": {
         "grpc-service-name": "GunService",
         "grpc-mode": "gun"
-      },
-      "alpn": [
-        "http/1.1"
-      ]
+      }
     },
     {
       "name": "ALRZ☃️-5",
@@ -154,7 +151,7 @@
       "type": "vless",
       "server": "www.pexqelo.ir",
       "port": 443,
-      "uuid": "1ca992ad-f170-403c-bdbe-f9bcce8ed655",
+      "uuid": "ad02c82b-5c6e-4b83-b2cf-1f30efe507eb",
       "network": "grpc",
       "tls": true,
       "udp": true,
@@ -175,9 +172,9 @@
       "type": "vless",
       "server": "www.pexqelo.ir",
       "port": 443,
-      "uuid": "ad02c82b-5c6e-4b83-b2cf-1f30efe507eb",
+      "uuid": "414cf859-2657-4266-8790-5fb33ea10bdd",
       "network": "grpc",
-      "tls": true,
+      "tls": false,
       "udp": true,
       "skip-cert-verify": false,
       "tcp-fast-open": true,
@@ -278,18 +275,39 @@
     {
       "name": "ALRZ☃️-12",
       "type": "vless",
-      "server": "185.103.164.69",
-      "port": 8443,
-      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "server": "144.31.171.20",
+      "port": 443,
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
       "network": "grpc",
       "tls": true,
       "udp": true,
       "skip-cert-verify": false,
       "tcp-fast-open": true,
       "fast-open": true,
-      "servername": "ch3.skskks.top",
+      "servername": "pl2.omgcloud.ru",
       "flow": "",
-      "client-fingerprint": "chrome",
+      "client-fingerprint": "firefox",
+      "packet-encoding": "xudp",
+      "grpc-opts": {
+        "grpc-service-name": "GunService",
+        "grpc-mode": "gun"
+      }
+    },
+    {
+      "name": "ALRZ☃️-13",
+      "type": "vless",
+      "server": "144.31.171.20",
+      "port": 443,
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "network": "grpc",
+      "tls": true,
+      "udp": true,
+      "skip-cert-verify": false,
+      "tcp-fast-open": true,
+      "fast-open": true,
+      "servername": "pl2.omgcloud.ru",
+      "flow": "",
+      "client-fingerprint": "firefox",
       "packet-encoding": "xudp",
       "grpc-opts": {
         "grpc-service-name": "GunService",
@@ -323,7 +341,8 @@
         "ALRZ☃️-9",
         "ALRZ☃️-10",
         "ALRZ☃️-11",
-        "ALRZ☃️-12"
+        "ALRZ☃️-12",
+        "ALRZ☃️-13"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 120,
@@ -346,7 +365,8 @@
         "ALRZ☃️-9",
         "ALRZ☃️-10",
         "ALRZ☃️-11",
-        "ALRZ☃️-12"
+        "ALRZ☃️-12",
+        "ALRZ☃️-13"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 120,
@@ -368,7 +388,8 @@
         "ALRZ☃️-9",
         "ALRZ☃️-10",
         "ALRZ☃️-11",
-        "ALRZ☃️-12"
+        "ALRZ☃️-12",
+        "ALRZ☃️-13"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 300,
