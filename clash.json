@@ -191,9 +191,9 @@
     {
       "name": "ALRZ☃️-8",
       "type": "vless",
-      "server": "dl1.viraku.ir",
+      "server": "dl3.viraloz.ir",
       "port": 8443,
-      "uuid": "96f3918d-3e2d-4cc6-ae60-067348d6a880",
+      "uuid": "cc9a9ff2-9055-453d-b3d0-0f5c63cf3809",
       "network": "grpc",
       "tls": true,
       "udp": true,
