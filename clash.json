@@ -130,7 +130,7 @@
       "type": "vless",
       "server": "www.pexqelo.ir",
       "port": 443,
-      "uuid": "1dffabeb-3359-4d5d-af84-565feb2e688e",
+      "uuid": "118a5118-d800-4a5c-a0a6-c4d49abe1f6c",
       "network": "grpc",
       "tls": true,
       "udp": true,
@@ -151,7 +151,7 @@
       "type": "vless",
       "server": "www.pexqelo.ir",
       "port": 443,
-      "uuid": "87e2f0cf-7b96-4bea-9fa4-42738857ebe3",
+      "uuid": "96600c3d-5ddc-4bd2-a272-f20a5e663747",
       "network": "grpc",
       "tls": true,
       "udp": true,
@@ -229,27 +229,6 @@
         "grpc-service-name": "GunService",
         "grpc-mode": "gun"
       }
-    },
-    {
-      "name": "ALRZ☃️-10",
-      "type": "vless",
-      "server": "144.31.217.127",
-      "port": 443,
-      "uuid": "44674be3-f15e-4be9-9f87-4e9b3ded106f",
-      "network": "grpc",
-      "tls": true,
-      "udp": true,
-      "skip-cert-verify": false,
-      "tcp-fast-open": true,
-      "fast-open": true,
-      "servername": "neaf2fd.meshstatic.uk",
-      "flow": "",
-      "client-fingerprint": "randomized",
-      "packet-encoding": "xudp",
-      "grpc-opts": {
-        "grpc-service-name": "e5a7bdb1f8ee",
-        "grpc-mode": "gun"
-      }
     }
   ],
   "proxy-groups": [
@@ -275,8 +254,7 @@
         "ALRZ☃️-6",
         "ALRZ☃️-7",
         "ALRZ☃️-8",
-        "ALRZ☃️-9",
-        "ALRZ☃️-10"
+        "ALRZ☃️-9"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 120,
@@ -296,8 +274,7 @@
         "ALRZ☃️-6",
         "ALRZ☃️-7",
         "ALRZ☃️-8",
-        "ALRZ☃️-9",
-        "ALRZ☃️-10"
+        "ALRZ☃️-9"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 120,
@@ -316,8 +293,7 @@
         "ALRZ☃️-6",
         "ALRZ☃️-7",
         "ALRZ☃️-8",
-        "ALRZ☃️-9",
-        "ALRZ☃️-10"
+        "ALRZ☃️-9"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 300,
