@@ -233,6 +233,27 @@
     {
       "name": "ALRZ☃️-10",
       "type": "vless",
+      "server": "179.254.166.3",
+      "port": 443,
+      "uuid": "1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2",
+      "network": "grpc",
+      "tls": true,
+      "udp": true,
+      "skip-cert-verify": false,
+      "tcp-fast-open": true,
+      "fast-open": true,
+      "servername": "graphregion.cleanfoodshop.org",
+      "flow": "",
+      "client-fingerprint": "firefox",
+      "packet-encoding": "xudp",
+      "grpc-opts": {
+        "grpc-service-name": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/",
+        "grpc-mode": "gun"
+      }
+    },
+    {
+      "name": "ALRZ☃️-11",
+      "type": "vless",
       "server": "84.32.102.152",
       "port": 443,
       "uuid": "telegram-id-ArV2ray",
@@ -276,7 +297,8 @@
         "ALRZ☃️-7",
         "ALRZ☃️-8",
         "ALRZ☃️-9",
-        "ALRZ☃️-10"
+        "ALRZ☃️-10",
+        "ALRZ☃️-11"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 120,
@@ -297,7 +319,8 @@
         "ALRZ☃️-7",
         "ALRZ☃️-8",
         "ALRZ☃️-9",
-        "ALRZ☃️-10"
+        "ALRZ☃️-10",
+        "ALRZ☃️-11"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 120,
@@ -317,7 +340,8 @@
         "ALRZ☃️-7",
         "ALRZ☃️-8",
         "ALRZ☃️-9",
-        "ALRZ☃️-10"
+        "ALRZ☃️-10",
+        "ALRZ☃️-11"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": 300,
